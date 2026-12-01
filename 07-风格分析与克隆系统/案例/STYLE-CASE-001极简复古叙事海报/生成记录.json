@@ -55,6 +55,15 @@
       "image_archive": "not_uploaded",
       "calibration": "CLONE-001-calibration-03",
       "reason": "上一轮过度几何化且文字区缺失；无文字符合当时任务但不足以检验文学海报身份。；底部流线仅有少量孤立尖切，缺乏原图连续曲线节奏。；深蓝区域不足、红色偏橙；边缘磨蚀过于连续。；单侧灯束触边导致主形不完整；恢复左右留边与上中下层级。"
+    },
+    {
+      "attempt_id": "CLONE-001-calibration-03-repeat",
+      "image_generation_id": "da24f75a-3c98-4b4f-abc9-be782433115f",
+      "prompt_source": "clone_prompts/候选校正-03/02_prompt_en.json",
+      "review": "invalid_execution",
+      "reason": "工具实际生成指令恢复此前被否决的灯塔、月轮、浪花及旧文案，并未忠实执行校正03，不能作为该JSON有效性测试。",
+      "image_archive": "not_uploaded",
+      "independent_json_test": false
     }
   ],
   "status": "calibration_in_progress",
@@ -62,7 +71,7 @@
     {
       "name": "同类原创克隆：深海守望",
       "path": "clone_prompts",
-      "status": "retry_required"
+      "status": "independent_test_required"
     },
     {
       "name": "跨题材迁移：雪山探险",
