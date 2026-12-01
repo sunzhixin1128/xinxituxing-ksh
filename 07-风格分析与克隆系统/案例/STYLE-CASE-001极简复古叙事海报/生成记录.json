@@ -1,13 +1,30 @@
 {
   "style_id": "STYLE-CASE-001",
   "style_version": "0.1.0",
-  "attempts": [],
-  "status": "not_generated",
+  "attempts": [
+    {
+      "attempt_id": "CLONE-001-JSON-A01",
+      "image_generation_id": "e74a5eb1-7e9b-4146-a2e9-c6fe79c043a5",
+      "prompt_source": "clone_prompts/02_prompt_en.json",
+      "source_style_version": "0.1.0",
+      "execution": "根据仓库 JSON 规则在当前有参考图的对话中转译生成；非隔离原样 JSON 直传",
+      "review": "fail",
+      "failed_must": [
+        "R02",
+        "R04",
+        "R09"
+      ],
+      "image_archive": "not_uploaded",
+      "reason": "颜色面积及色相偏离，底部承载面偏小，做旧强于参考；本轮不入库失败样图",
+      "calibration": "CLONE-001-calibration-01"
+    }
+  ],
+  "status": "calibration_in_progress",
   "planned_tasks": [
     {
       "name": "同类原创克隆：深海守望",
       "path": "clone_prompts",
-      "status": "not_tested"
+      "status": "retry_required"
     },
     {
       "name": "跨题材迁移：雪山探险",
@@ -27,5 +44,5 @@
   ],
   "reference_conditioning": null,
   "model": null,
-  "notes": "仅编制方案；无实际样图或模型参数。"
+  "notes": "未通过的样图不归档；仅保留失败审计及候选校正提示词。"
 }
