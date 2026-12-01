@@ -46,6 +46,15 @@
       "image_archive": "not_uploaded",
       "reason": "硬边图标化、排版缺失、底部节奏与比例失衡",
       "calibration": "CLONE-001-calibration-03"
+    },
+    {
+      "attempt_id": "CLONE-001-calibration-02-repeat",
+      "image_generation_id": "4cb093c9-abea-49c0-a309-f4551baa96c9",
+      "user_verdict": "fail",
+      "review": "fail",
+      "image_archive": "not_uploaded",
+      "calibration": "CLONE-001-calibration-03",
+      "reason": "上一轮过度几何化且文字区缺失；无文字符合当时任务但不足以检验文学海报身份。；底部流线仅有少量孤立尖切，缺乏原图连续曲线节奏。；深蓝区域不足、红色偏橙；边缘磨蚀过于连续。；单侧灯束触边导致主形不完整；恢复左右留边与上中下层级。"
     }
   ],
   "status": "calibration_in_progress",
