@@ -17,6 +17,26 @@
       "image_archive": "not_uploaded",
       "reason": "颜色面积及色相偏离，底部承载面偏小，做旧强于参考；本轮不入库失败样图",
       "calibration": "CLONE-001-calibration-01"
+    },
+    {
+      "attempt_id": "CLONE-001-rejected-user-review",
+      "image_generation_id": "8cf6e081-8ef1-41b9-9a4f-1e5cf10cc2c5",
+      "review": "fail",
+      "user_verdict": "fail",
+      "failed_must": [
+        "R01",
+        "R02",
+        "R03",
+        "R05",
+        "R06",
+        "R08",
+        "R09",
+        "R12",
+        "R14",
+        "R16"
+      ],
+      "image_archive": "not_uploaded",
+      "calibration": "CLONE-001-calibration-02"
     }
   ],
   "status": "calibration_in_progress",

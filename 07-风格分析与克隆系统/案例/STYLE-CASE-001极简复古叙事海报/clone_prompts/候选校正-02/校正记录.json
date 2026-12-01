@@ -1,0 +1,143 @@
+{
+  "revision": "CLONE-001-calibration-02",
+  "status": "candidate_not_validated",
+  "user_verdict": "fail",
+  "measurements": {
+    "reference": {
+      "file": "image(4).webp",
+      "size": [
+        564,
+        820
+      ],
+      "clusters": [
+        [
+          "#96312D",
+          50.4
+        ],
+        [
+          "#282C41",
+          19
+        ],
+        [
+          "#DDD8C9",
+          16.5
+        ],
+        [
+          "#252838",
+          12.2
+        ],
+        [
+          "#8F9197",
+          1.8
+        ]
+      ]
+    },
+    "rejected": {
+      "file": "2be4c476-79c2-43e4-8888-7cfa3e1a17f7.webp",
+      "size": [
+        1040,
+        1512
+      ],
+      "clusters": [
+        [
+          "#A32016",
+          46.4
+        ],
+        [
+          "#0D2438",
+          32.6
+        ],
+        [
+          "#F5DEB9",
+          12.7
+        ],
+        [
+          "#F5E4C6",
+          6.7
+        ],
+        [
+          "#152D44",
+          1.7
+        ]
+      ]
+    },
+    "method": "Pillow RGB, crop relative x=.035–.965 y=.024–.976, quantize(colors=5,method=2), percent by pixel count; approximate clusters."
+  },
+  "failed_rules": [
+    "R01",
+    "R02",
+    "R03",
+    "R05",
+    "R06",
+    "R08",
+    "R09",
+    "R12",
+    "R14",
+    "R16"
+  ],
+  "observations": [
+    "亮红偏橙、纸白偏黄、蓝偏青；色彩面积接近不代表色相匹配",
+    "月轮、灯塔、亮浪花竞争锚点",
+    "无微小步行者，叙事尺度关系丢失",
+    "建筑细节和岩石浪花过多，整体成为风景插画",
+    "非指定文字及强磨损"
+  ],
+  "corrections": [
+    {
+      "id": "R01",
+      "zh": "优先象征主义平面设计，不是复古风景插画。将主题压缩为一个连续、易读、几乎无内部细节的大剪影，剪影与小叙事点共同传意。",
+      "en": "Prioritize symbolic graphic design, not nostalgic scenic illustration. Reduce the theme to one continuous, readable, almost internally blank large silhouette, communicating through its relationship with a tiny narrative cue."
+    },
+    {
+      "id": "R02",
+      "zh": "目标印刷色：暗灰砖红 #96312D、灰调旧纸白 #DDD8C9、低饱和紫相近黑蓝 #282C41 / #252838、少量中性灰 #8F9197。避免鲜朱红、黄奶油色、青蓝。参考色面积约红50%、深蓝31%、米白17%、灰2%；同类竖版仅作为近似目标，不跨品类锁死。",
+      "en": "Target muted gray brick red #96312D, gray aged ivory #DDD8C9, desaturated violet-leaning dark navy #282C41 / #252838, sparse neutral gray #8F9197. Avoid bright vermilion, yellow cream and teal navy. Reference areas roughly 50% red, 31% navy, 17% ivory, 2% gray; approximate target for similar portrait posters, not universal."
+    },
+    {
+      "id": "R03",
+      "zh": "完全平涂；无受光面和背光面分割，无灯束明暗渐变、无月轮。光束若需表现，必须为均匀实色图形。",
+      "en": "Completely flat fills; no lit-versus-shadowed surfaces, beam gradient or moon disk. When a beam is needed render it as a uniform solid shape."
+    },
+    {
+      "id": "R04",
+      "zh": "主剪影位于上中部，与底部承载面相接，横向跨度约画面宽度的70–85%，底部深蓝场约占画高35–38%；保持红色负空间连续，禁止额外大圆形。比例为同类海报候选目标。",
+      "en": "The dominant silhouette occupies the upper-middle region and meets the lower support, spanning about 70–85% of width; navy support occupies about 35–38% of height. Preserve continuous red negative space; no extra large circles. Candidate targets for this poster family."
+    },
+    {
+      "id": "R05",
+      "zh": "小叙事参照须可见，人物高度约画高2–3%，置于巨形和深色承载面的交界处；不扩大人物抢占锚点。",
+      "en": "Keep the narrative cue visible, with a human figure about 2–3% of image height at the junction of the emblem and dark support; do not enlarge it into a competing anchor."
+    },
+    {
+      "id": "R06",
+      "zh": "主形几乎全为单色无描边剪影，仅允许少数识别必需的镂空；取消写实建筑细部、栏杆、窗格、立体侧面。承载面用低对比灰色、宽窄变化的长线及尖收切口，不用亮白泡沫。",
+      "en": "The emblem is an almost entirely solid unoutlined silhouette with only essential cutouts; omit realistic architectural details, railings, window grids and modeled sides. Use low-contrast gray long tapered cuts of varying widths in the support, not bright white foam."
+    },
+    {
+      "id": "R08",
+      "zh": "主剪影内部尽量空白；底部承载区的刻线数量少、轮廓连续，无密集碎块和写实岩石层面。",
+      "en": "Keep the emblem interior nearly blank; use few continuous cuts in the supporting field, no dense fragments or realistically modeled rock faces."
+    },
+    {
+      "id": "R09",
+      "zh": "纸色偏灰而非暖黄。细微磨损集中于边缘及少量局部，中心色面保持平整干净；禁止全面粗颗粒、浓重污渍、厚重破损边框。",
+      "en": "Paper appears grayish rather than warm yellow. Fine wear is concentrated at edges and a few local patches; keep central color fields even and clean. No pervasive coarse grain, heavy staining or thick damaged borders."
+    },
+    {
+      "id": "R12",
+      "zh": "唯一一级视觉锚点是连续米白大剪影；不可再出现月轮、太阳盘或大块亮白浪花。",
+      "en": "The single primary anchor is the continuous large ivory silhouette; no moon disk, sun disk or large bright white surf."
+    },
+    {
+      "id": "R14",
+      "zh": "只呈现任务明确提供的文字；无文字时完全禁字。文字两侧禁止装饰横线、破折号和分隔线；若有边框使用细灰白纸边。",
+      "en": "Print only explicitly supplied text; when no text is specified, render none. No decorative side rules, dashes or separators around lettering; use a thin gray-ivory border if framed."
+    },
+    {
+      "id": "R16",
+      "zh": "禁止传统风景插画式灯塔、月轮、浪花、写实岩石、立体光影、复杂纹理、擅自加入标题、副标题、引语、装饰线。上述具体物件禁令仅用于本灯塔测试，不写入通用核心。",
+      "en": "For this lighthouse trial exclude conventional scenic lighthouse illustration, moon disks, surf, realistic rocks, volumetric shading, complex texture, unsolicited titles, subtitles, quotations or ornamental rules. These object-specific exclusions apply only to this trial, not the general core."
+    }
+  ],
+  "scope": "候选同类测试修订，不替代通用风格档案；具体物件禁令仅限本主题。"
+}
