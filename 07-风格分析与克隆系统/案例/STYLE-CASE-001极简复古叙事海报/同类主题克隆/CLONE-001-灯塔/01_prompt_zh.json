@@ -1,0 +1,217 @@
+{
+  "metadata": {
+    "case_id": "STYLE-CASE-001",
+    "test_id": "CLONE-001",
+    "status": "pending_user_review",
+    "language": "zh-CN",
+    "lock_strength": "strict"
+  },
+  "fixed_style": [
+    {
+      "id": "R01",
+      "name": "风格本体与立场",
+      "instruction": "限色平面象征叙事海报：一个主导象征形、微小叙事参照、文学海报文字层级；以图形关系讲述主题。",
+      "evidence": "红底、米白巨形、深蓝海面、小舟和上下文字区。"
+    },
+    {
+      "id": "R02",
+      "name": "色彩语法",
+      "instruction": "暗砖红#96312D、灰米白#DDD8C9、近黑海军蓝#282C41/#252838、辅助灰#8F9197。参考图近似面积：红50.4%、蓝31.2%、米白16.5%、灰1.8%。",
+      "evidence": "参考图内框五色聚类近似值，不是实际油墨配方。"
+    },
+    {
+      "id": "R03",
+      "name": "光线逻辑",
+      "instruction": "以离散色面明度对比建立亮暗；避免写实投影、体积光、渐变高光和镜面反射。",
+      "evidence": "主体主要由米白与深蓝色块区分。"
+    },
+    {
+      "id": "R04",
+      "name": "构图规则",
+      "instruction": "竖幅文学海报层级：顶部文字区、中部大型象征形、下部深色承载区与标题区；保留连续负空间。",
+      "evidence": "参考图564×820，顶部引语、中部主形、下部海面和底部标题。"
+    },
+    {
+      "id": "R05",
+      "name": "尺度关系",
+      "instruction": "巨大主形与极小叙事参照形成尺度反差；小形体必须有语义。",
+      "evidence": "鲸尾与远处小舟及人物形成对照。"
+    },
+    {
+      "id": "R06",
+      "name": "造型与线质",
+      "instruction": "主体采用简化完整的平面剪影或大色块；承载区使用少量长曲线、宽窄变化和自然尖收刻线。",
+      "evidence": "主形无明显描边，海面以深蓝色块和灰色长弧线表达流动。"
+    },
+    {
+      "id": "R07",
+      "name": "三级边缘控制",
+      "instruction": "主形边缘清晰；内部细节和承载线条降低对比；背景纹理最弱。",
+      "evidence": "主形轮廓清楚，海面线条次之，背景磨蚀最弱。"
+    },
+    {
+      "id": "R08",
+      "name": "完成度分配",
+      "instruction": "完成度集中在主轮廓、关键识别点和少量叙事参照；大面积内部简化。",
+      "evidence": "鲸尾内部留白较多，海浪刻线较丰富，小舟高度概括。"
+    },
+    {
+      "id": "R09",
+      "name": "材质与肌理",
+      "instruction": "哑光旧纸与不均匀印墨观感：细颗粒、局部掉墨、少量刮痕和浅色纸边；强度克制。",
+      "evidence": "参考图可见局部磨蚀、细斑、纸边和印刷不均。"
+    },
+    {
+      "id": "R10",
+      "name": "主体与场景规则",
+      "instruction": "主形与简化承载场形成接触、交叠或明确空间关系；微小叙事点位于关键关系处。",
+      "evidence": "小舟位于巨形下端与海面交界处。"
+    },
+    {
+      "id": "R11",
+      "name": "信息密度",
+      "instruction": "采用疏—密—疏节奏：背景和主形内部安静，承载区局部集中线条，文字区清楚。",
+      "evidence": "红底和主体内部稀疏，下部海浪较密，文字区清楚。"
+    },
+    {
+      "id": "R12",
+      "name": "视觉锚点",
+      "instruction": "单一高对比大型象征形为一级锚点；微小叙事参照第二；标题和纹理第三。",
+      "evidence": "米白鲸尾最醒目，小舟、海面、标题依次补充。"
+    },
+    {
+      "id": "R13",
+      "name": "视觉张力",
+      "instruction": "以大/小、红/蓝、米白/深色、静态主形/动态线条、疏/密建立张力。",
+      "evidence": "参考图具备尺度、色相、明度、动静和密度对比。"
+    },
+    {
+      "id": "R14",
+      "name": "版式与字体规范",
+      "instruction": "文字海报采用经典衬线字体；顶部可放居中短引语，底部大标题和小副标题/署名。只用指定文案；文字旁不加横线、破折号或分隔线。",
+      "evidence": "参考图顶部衬线引语、底部大写标题和小署名；用户明确不要文字旁横线。"
+    },
+    {
+      "id": "R15",
+      "name": "图形符号几何约束",
+      "instruction": "保留新主题拓扑、轮廓和最小识别特征；允许概括，但结构完整、连续、可辨识。",
+      "evidence": "主形轮廓、小舟剪影和波纹关系构成识别。"
+    },
+    {
+      "id": "R16",
+      "name": "负向防跑偏禁令",
+      "instruction": "避免摄影写实、塑料感3D、复杂渐变、霓虹、镜面反射、粗噪点、重污损、无关文字、水印及原题材残留。",
+      "evidence": "参考图为限色平面图形与局部印刷磨蚀。"
+    }
+  ],
+  "theme_adaptation": [
+    {
+      "step": 1,
+      "rule": "主题语义拆解",
+      "instruction": "识别新主题主体、最小识别特征、叙事关系和必须保留的信息，列出原图剔除项。"
+    },
+    {
+      "step": 2,
+      "rule": "色彩与材质转译",
+      "instruction": "将固有色映射到砖红、灰米白、深蓝和辅助灰；将真实材质转成平面色块、剪影和少量刻线。"
+    },
+    {
+      "step": 3,
+      "rule": "构图与疏密重排",
+      "instruction": "保留主次层级和疏密节奏，按新画幅重排主体、承载场、负空间与文字区，不复制原图坐标。"
+    },
+    {
+      "step": 4,
+      "rule": "品类焦点与约束核验",
+      "instruction": "按目标品类分配细节，核验结构、文案、数据和原图内容残留，输出四版同源提示词。"
+    }
+  ],
+  "theme": {
+    "target_category": "文学主题竖版海报",
+    "subject": "结构完整的海岸灯塔",
+    "subject_state": "高耸略微锥形塔身；完整灯室、环形观景平台、穹顶、檐口、尖塔和避雷针；光束从灯室内部向右发出",
+    "environment": "暗砖红天空、灰米白圆形背景光盘、下部近黑海军蓝海面与岩礁",
+    "narrative_relation": "灯塔为唯一主锚点，海面和岩礁为承载场",
+    "focal_detail": "平台、平台立柱、灯室窗框与竖柱、穹顶、檐口、底面、尖塔的结构完整性和深海军蓝锁色",
+    "text": {
+      "top_line_1": "Beyond the Horizon",
+      "top_line_2": "There Is Always a Light.",
+      "title": "THE LIGHTHOUSE",
+      "subtitle": "A JOURNEY AT SEA"
+    },
+    "aspect_ratio": "2:3"
+  },
+  "project_lock": {
+    "observation_platform": {
+      "shape": "Complete circular observation balcony",
+      "floor": "#282C41",
+      "railing": "#282C41",
+      "vertical_support_columns": "#282C41",
+      "structural_brackets": "#282C41",
+      "underside": "#252838",
+      "connection": "All columns and brackets must be structurally connected to the lighthouse tower",
+      "color_lock": true,
+      "forbidden_colors": [
+        "Brick red",
+        "Bright red",
+        "Orange red",
+        "Background red"
+      ]
+    },
+    "lantern_room": {
+      "shape": "Complete enclosed lighthouse lantern chamber",
+      "vertical_columns": {
+        "color": "#282C41",
+        "material": "Opaque dark navy structural members",
+        "quantity": "Evenly distributed vertical supports",
+        "constraint": "All vertical columns must remain solid dark navy"
+      },
+      "window_frames": "#282C41",
+      "window_glass": "#DDD8C9",
+      "horizontal_frames": "#282C41",
+      "structural_rings": "#282C41",
+      "constraint": "Ivory is allowed only on glass surfaces. Never apply red to structural columns, window frames or supports."
+    },
+    "roof": {
+      "shape": "Complete domed lighthouse roof",
+      "main_color": "#282C41",
+      "dome": "#282C41",
+      "eaves": "#282C41",
+      "underside": "#252838",
+      "roof_supports": "#282C41",
+      "finial": "#282C41",
+      "spire": "#282C41",
+      "constraint": "The entire roof assembly must be dark navy, including its underside, edges and supporting structure. No red components."
+    },
+    "project_locked": {
+      "all_lighthouse_structural_components": "#282C41",
+      "all_lighthouse_structural_components_color_locked": true,
+      "observation_platform_columns_red": false,
+      "lantern_room_columns_red": false,
+      "roof_red": false,
+      "roof_supports_red": false,
+      "window_frames_red": false,
+      "red_background_color_bleeding": false,
+      "glass_color": "#DDD8C9",
+      "red_allowed_only_in_background": true,
+      "structural_color_priority": "Absolute priority over background colors and lighting effects"
+    }
+  },
+  "source_content_to_exclude": [
+    "鲸尾主体",
+    "小舟及舟上人物",
+    "MOBY DICK书名",
+    "原图引语",
+    "Herman Melville署名",
+    "原图具体海浪轮廓和坐标"
+  ],
+  "output": {
+    "image_count": 1,
+    "aspect_ratio": "2:3",
+    "standalone": true,
+    "presentation_board": false,
+    "mockup": false,
+    "typography": "只使用指定文案；文字旁不加横线、破折号或分隔线",
+    "review_required": true
+  }
+}

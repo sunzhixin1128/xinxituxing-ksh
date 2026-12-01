@@ -1,0 +1,41 @@
+{
+  "case_id": "STYLE-CASE-001",
+  "version": "0.2.0",
+  "status": "pending_user_review",
+  "generation_id": "5266902b-542d-4cb7-af29-9bbd4ab45b90",
+  "image_archived": false,
+  "user_approval": false,
+  "promotion_allowed": false,
+  "checks": [
+    {
+      "id": "platform",
+      "label": "平台地面、栏杆、立柱、托架为深海军蓝",
+      "status": "pending"
+    },
+    {
+      "id": "lantern",
+      "label": "灯室结构件深海军蓝、玻璃灰米白",
+      "status": "pending"
+    },
+    {
+      "id": "roof",
+      "label": "穹顶、檐口、底面、支撑、顶部球体、尖塔为深海军蓝",
+      "status": "pending"
+    },
+    {
+      "id": "continuity",
+      "label": "塔身—平台—灯室—穹顶—尖塔连接完整",
+      "status": "pending"
+    },
+    {
+      "id": "style",
+      "label": "风格、色域、构图、密度、肌理符合母版",
+      "status": "pending"
+    },
+    {
+      "id": "typography",
+      "label": "文字准确且无装饰横线",
+      "status": "pending"
+    }
+  ]
+}
