@@ -1,0 +1,532 @@
+{
+  "schema_version": "1.0",
+  "style_id": "STYLE-CASE-001",
+  "style_version": "0.1.0",
+  "style_name": "极简复古叙事海报",
+  "status": "provisional",
+  "references": [
+    {
+      "reference_id": "R1",
+      "source": "用户在当前对话上传《MOBY DICK》文学海报参考图；作者与公开原始链接未知",
+      "filename": "image(4).webp",
+      "width_px": 564,
+      "height_px": 820,
+      "usage": "风格分析",
+      "public_archive": "未确认公开再分发权限，不上传原图",
+      "palette_measurement": {
+        "method": "Pillow RGB crop (20,20,544,800), quantize colors=5 method=2；聚类近似，不是实际油墨配方",
+        "clusters": [
+          {
+            "hex": "#96312D",
+            "area_pct": 50.4
+          },
+          {
+            "hex": "#282C41",
+            "area_pct": 19
+          },
+          {
+            "hex": "#DDD8C9",
+            "area_pct": 16.5
+          },
+          {
+            "hex": "#252838",
+            "area_pct": 12.2
+          },
+          {
+            "hex": "#8F9197",
+            "area_pct": 1.8
+          }
+        ],
+        "rounding": "百分比独立四舍五入"
+      }
+    }
+  ],
+  "dimensions": [
+    {
+      "id": "01",
+      "name": "风格本体与立场",
+      "status": "applicable",
+      "evidence": "全图：限色块面、单一巨形、微小叙事点与书封式文字；表面有印刷磨蚀。"
+    },
+    {
+      "id": "02",
+      "name": "色彩语法",
+      "status": "applicable",
+      "evidence": "内框近似量化：红#96312D 50.4%，米白#DDD8C9 16.5%，深蓝两簇#282C41 19.0%与#252838 12.2%，灰#8F9197 1.8%。"
+    },
+    {
+      "id": "03",
+      "name": "光线逻辑",
+      "status": "applicable",
+      "evidence": "主体内部几乎无连续塑形阴影；亮暗由米白、红与深蓝形成。"
+    },
+    {
+      "id": "04",
+      "name": "构图规则",
+      "status": "applicable",
+      "evidence": "内框约x20–544、y20–800；顶端引语约y55–100；象征形横跨约x53–511、y101–515；海面约自y505起；标题约y729–775。"
+    },
+    {
+      "id": "05",
+      "name": "尺度关系",
+      "status": "applicable",
+      "evidence": "主形跨度约458px，小舟约118px，人物约十余至二十像素高；均为目测边界估计。"
+    },
+    {
+      "id": "06",
+      "name": "造型与线质",
+      "status": "applicable",
+      "evidence": "主体无外描边；海面以宽色块和长弧形灰线构造运动。"
+    },
+    {
+      "id": "07",
+      "name": "三级边缘控制",
+      "status": "applicable",
+      "evidence": "米白外轮廓清楚，海浪线条清晰但明度较低；做旧颗粒局部打断边界，未见真实景深。"
+    },
+    {
+      "id": "08",
+      "name": "完成度分配",
+      "status": "applicable",
+      "evidence": "中央形体内部大面积无细节；底部曲线较丰富；小舟只保留识别性动作轮廓。"
+    },
+    {
+      "id": "09",
+      "name": "材质与肌理",
+      "status": "applicable",
+      "evidence": "红底及米白形局部细斑、划痕、掉墨；外缘有浅色纸边。"
+    },
+    {
+      "id": "10",
+      "name": "主体与场景规则",
+      "status": "applicable",
+      "evidence": "小舟嵌入巨形下端与海面交界，背景未铺满写实场景。"
+    },
+    {
+      "id": "11",
+      "name": "信息密度",
+      "status": "applicable",
+      "evidence": "红底与米白形内均低密度，海浪形成底部局部密集区。"
+    },
+    {
+      "id": "12",
+      "name": "视觉锚点",
+      "status": "applicable",
+      "evidence": "米白巨形最醒目；小舟为二级叙事点；标题、海浪随后。"
+    },
+    {
+      "id": "13",
+      "name": "视觉张力",
+      "status": "applicable",
+      "evidence": "大/小、亮/暗、红/深蓝、静态形/动势曲线、满/空形成对照。"
+    },
+    {
+      "id": "14",
+      "name": "版式与字体规范",
+      "status": "applicable",
+      "evidence": "顶部居中小型衬线引语、底部大号大写衬线标题及小副署名、浅边框。"
+    },
+    {
+      "id": "15",
+      "name": "图形符号几何约束",
+      "status": "applicable",
+      "evidence": "大形依赖剪影边缘、小舟依赖最小识别特征、波纹长弧尖收。"
+    },
+    {
+      "id": "16",
+      "name": "负向防跑偏禁令",
+      "status": "applicable",
+      "evidence": "参考不具备照片写实、3D高光、复杂多色渐变及现代霓虹。"
+    }
+  ],
+  "rules": [
+    {
+      "rule_id": "R01",
+      "dimension": "01",
+      "dimension_name": "风格本体与立场",
+      "dimension_en": "Style identity",
+      "evidence": {
+        "reference_id": "R1",
+        "observation": "全图：限色块面、单一巨形、微小叙事点与书封式文字；表面有印刷磨蚀。",
+        "kind": "observation_and_inference"
+      },
+      "confidence": {
+        "level": "high",
+        "reason": "单幅作品可见特征；跨主题稳定性未验证，非作者或工艺鉴定"
+      },
+      "relation": "采用平面图形叙事与仿旧限色印刷的组合：以单个可识别的象征形体和少量尺度参照表达命题，而非写实描绘。",
+      "relation_en": "Use flat symbolic graphic storytelling with restrained, distressed spot-color print aesthetics: communicate the premise through one recognizable emblem and sparse scale cues, not realism.",
+      "purpose": "维持平面视觉语法与可读性",
+      "scope": "core",
+      "priority": "must",
+      "allowed_variation": "媒介实际工艺未知；不同载体保留图形机制，不强制文学题材。",
+      "check": "第一眼可读为平面象征图形，非摄影或立体渲染。"
+    },
+    {
+      "rule_id": "R02",
+      "dimension": "02",
+      "dimension_name": "色彩语法",
+      "dimension_en": "Color grammar",
+      "evidence": {
+        "reference_id": "R1",
+        "observation": "内框近似量化：红#96312D 50.4%，米白#DDD8C9 16.5%，深蓝两簇#282C41 19.0%与#252838 12.2%，灰#8F9197 1.8%。",
+        "kind": "measurement_and_observation"
+      },
+      "confidence": {
+        "level": "high",
+        "reason": "单幅作品可见特征；跨主题稳定性未验证，非作者或工艺鉴定"
+      },
+      "relation": "使用暗砖红背景、暖旧纸白象征形、近黑海军蓝承载面和少量灰色刻线；色域限定在三大角色与从属灰阶；大色面保持均匀，高对比由色面关系建立。",
+      "relation_en": "Use muted brick-red ground, warm aged-ivory emblem, near-black navy supporting field, and sparse subordinate gray marks. Limit the palette to three major roles plus subordinate gray values; keep broad fields even, deriving contrast from their juxtaposition.",
+      "purpose": "维持平面视觉语法与可读性",
+      "scope": "core",
+      "priority": "must",
+      "allowed_variation": "默认沿用实测近似色域；比例随画幅与内容调整。仅用户要求换色或语义色冲突时，以同等明度层级和克制色域替换并记录。",
+      "check": "主体与背景、底部与主体清晰分离；无高饱和霓虹或新主色。"
+    },
+    {
+      "rule_id": "R03",
+      "dimension": "03",
+      "dimension_name": "光线逻辑",
+      "dimension_en": "Lighting",
+      "evidence": {
+        "reference_id": "R1",
+        "observation": "主体内部几乎无连续塑形阴影；亮暗由米白、红与深蓝形成。",
+        "kind": "observation_and_inference"
+      },
+      "confidence": {
+        "level": "high",
+        "reason": "单幅作品可见特征；跨主题稳定性未验证，非作者或工艺鉴定"
+      },
+      "relation": "取消写实定向照明和体积渐变；用高明度象征形、低明度承载面及局部色面反差构成亮暗。",
+      "relation_en": "Avoid realistic directional illumination and volumetric gradients; create light-dark contrast using a high-value emblem, a low-value supporting field and local flat-color contrasts.",
+      "purpose": "维持平面视觉语法与可读性",
+      "scope": "core",
+      "priority": "must",
+      "allowed_variation": "物理光比、色温和灯位不适用；必要的内部细节只用离散色面。",
+      "check": "看不到写实高光、投影或渐变体积。"
+    },
+    {
+      "rule_id": "R04",
+      "dimension": "04",
+      "dimension_name": "构图规则",
+      "dimension_en": "Composition",
+      "evidence": {
+        "reference_id": "R1",
+        "observation": "内框约x20–544、y20–800；顶端引语约y55–100；象征形横跨约x53–511、y101–515；海面约自y505起；标题约y729–775。",
+        "kind": "observation_and_inference"
+      },
+      "confidence": {
+        "level": "medium",
+        "reason": "单幅作品可见特征；跨主题稳定性未验证，非作者或工艺鉴定"
+      },
+      "relation": "采用边界清楚的海报式层级：安静背景托举单一大形，下部或侧部较重的承载区域建立平衡；留出独立文字空间，观看顺序为大形、叙事小点、次级文字。",
+      "relation_en": "Build a clearly bounded poster hierarchy: quiet ground supports one dominant emblem; a heavier lower or lateral field balances it. Reserve separate text space and lead the eye from emblem to small narrative cue to secondary text.",
+      "purpose": "建立识别、叙事和主次关系",
+      "scope": "conditional",
+      "priority": "must",
+      "allowed_variation": "竖幅叙事海报优先居中大形与下重结构；其他画幅重排，不锁原坐标；不强制三段布局。",
+      "check": "主形独占第一视觉层，次级信息不争抢；版面有明确阅读路径。"
+    },
+    {
+      "rule_id": "R05",
+      "dimension": "05",
+      "dimension_name": "尺度关系",
+      "dimension_en": "Scale",
+      "evidence": {
+        "reference_id": "R1",
+        "observation": "主形跨度约458px，小舟约118px，人物约十余至二十像素高；均为目测边界估计。",
+        "kind": "observation_and_inference"
+      },
+      "confidence": {
+        "level": "medium",
+        "reason": "单幅作品可见特征；跨主题稳定性未验证，非作者或工艺鉴定"
+      },
+      "relation": "在叙事海报中以巨大的象征形对照很小但可辨的参照形体；尺度用于讲述关系，不暗示实际物理比例。",
+      "relation_en": "In narrative posters, contrast an oversized emblem with a small yet readable reference form; scale communicates the narrative relationship rather than literal physical proportions.",
+      "purpose": "建立识别、叙事和主次关系",
+      "scope": "conditional",
+      "priority": "must",
+      "allowed_variation": "微小参照可为人物、器物或标记；产品特写、字体和信息图不强行加入人或篡改数据比例。",
+      "check": "大/小关系明确；次级形体仍可读，统计量不失真。"
+    },
+    {
+      "rule_id": "R06",
+      "dimension": "06",
+      "dimension_name": "造型与线质",
+      "dimension_en": "Shape and mark-making",
+      "evidence": {
+        "reference_id": "R1",
+        "observation": "主体无外描边；海面以宽色块和长弧形灰线构造运动。",
+        "kind": "observation_and_inference"
+      },
+      "confidence": {
+        "level": "high",
+        "reason": "单幅作品可见特征；跨主题稳定性未验证，非作者或工艺鉴定"
+      },
+      "relation": "主体采用高度简化的闭合剪影或大色块，无普遍描边；内部只保留识别必要结构；承载区域以疏密变化的流线、尖收笔或简化几何刻线表达运动或结构。",
+      "relation_en": "Use highly simplified closed silhouettes or large flat shapes without universal outlines; retain only identity-critical internal structure. Render motion or structure in supporting regions using varied-density flowing, tapered or simplified geometric cuts.",
+      "purpose": "维持平面视觉语法与可读性",
+      "scope": "core",
+      "priority": "must",
+      "allowed_variation": "刻线形态随新主题变化，不默认使用海浪曲线。",
+      "check": "缩小观看仍识别主体，刻线不变成繁密写实纹理。"
+    },
+    {
+      "rule_id": "R07",
+      "dimension": "07",
+      "dimension_name": "三级边缘控制",
+      "dimension_en": "Edge hierarchy",
+      "evidence": {
+        "reference_id": "R1",
+        "observation": "米白外轮廓清楚，海浪线条清晰但明度较低；做旧颗粒局部打断边界，未见真实景深。",
+        "kind": "observation_and_inference"
+      },
+      "confidence": {
+        "level": "high",
+        "reason": "单幅作品可见特征；跨主题稳定性未验证，非作者或工艺鉴定"
+      },
+      "relation": "保持第一层主轮廓清晰、第二层内部与承载线条较弱、第三层背景以低对比磨蚀或省略退出；不使用整体柔焦。",
+      "relation_en": "Keep primary contours crisp, secondary internal and supporting marks weaker, and tertiary background subdued through low-contrast wear or omission; avoid global blur.",
+      "purpose": "维持平面视觉语法与可读性",
+      "scope": "core",
+      "priority": "must",
+      "allowed_variation": "按平面媒介建立边缘层级，不强造远景光学虚化。",
+      "check": "主轮廓不被噪点吞没；细线和背景明显退后。"
+    },
+    {
+      "rule_id": "R08",
+      "dimension": "08",
+      "dimension_name": "完成度分配",
+      "dimension_en": "Detail allocation",
+      "evidence": {
+        "reference_id": "R1",
+        "observation": "中央形体内部大面积无细节；底部曲线较丰富；小舟只保留识别性动作轮廓。",
+        "kind": "observation_and_inference"
+      },
+      "confidence": {
+        "level": "high",
+        "reason": "单幅作品可见特征；跨主题稳定性未验证，非作者或工艺鉴定"
+      },
+      "relation": "将完成度集中在主轮廓、关键识别点和必要的承载节奏；大色面保持低细节，仅以轻磨损增加表面信息。",
+      "relation_en": "Concentrate finish on the main contour, identity-critical cues and necessary supporting rhythm; keep broad color fields low-detail with only light wear.",
+      "purpose": "维持平面视觉语法与可读性",
+      "scope": "core",
+      "priority": "must",
+      "allowed_variation": "焦点随品类调整；产品保留结构、信息图保留标签和刻度，不添加无意义装饰。",
+      "check": "细节有选择，主体不被内部纹饰填满。"
+    },
+    {
+      "rule_id": "R09",
+      "dimension": "09",
+      "dimension_name": "材质与肌理",
+      "dimension_en": "Material and texture",
+      "evidence": {
+        "reference_id": "R1",
+        "observation": "红底及米白形局部细斑、划痕、掉墨；外缘有浅色纸边。",
+        "kind": "observation_and_inference"
+      },
+      "confidence": {
+        "level": "medium",
+        "reason": "单幅作品可见特征；跨主题稳定性未验证，非作者或工艺鉴定"
+      },
+      "relation": "模拟哑光旧纸上的不均匀油墨附着：细小低强度磨点、零星划痕、局部边缘磨蚀；保持正文和轮廓可读。",
+      "relation_en": "Simulate uneven matte ink on aged paper: fine, restrained speckles, occasional scratches and local edge wear; maintain legibility of lettering and contours.",
+      "purpose": "维持平面视觉语法与可读性",
+      "scope": "core",
+      "priority": "must",
+      "allowed_variation": "仅为可见印刷效果推断，不声称实际使用丝网印刷；纹理强度可随载体降低。",
+      "check": "磨损局部可见但不覆盖主体，避免重污渍或统一噪声。"
+    },
+    {
+      "rule_id": "R10",
+      "dimension": "10",
+      "dimension_name": "主体与场景规则",
+      "dimension_en": "Subject and setting",
+      "evidence": {
+        "reference_id": "R1",
+        "observation": "小舟嵌入巨形下端与海面交界，背景未铺满写实场景。",
+        "kind": "observation_and_inference"
+      },
+      "confidence": {
+        "level": "high",
+        "reason": "单幅作品可见特征；跨主题稳定性未验证，非作者或工艺鉴定"
+      },
+      "relation": "用单一象征形体与简化的承载场建立主题；参照小形与承载面形成明确接触、遮挡或相对位置关系；背景服务象征而非堆砌场景。",
+      "relation_en": "Express the theme through one emblem and a simplified supporting field; establish clear contact, overlap or relative placement between any small cue and its support. Background serves the emblem instead of accumulating scenery.",
+      "purpose": "建立识别、叙事和主次关系",
+      "scope": "conditional",
+      "priority": "must",
+      "allowed_variation": "抽象、产品或数据主题可以用独立模块代替小形；不强制原图鲸尾、小舟或海浪。",
+      "check": "形体关系有叙事用途，无无意义悬浮或题材残留。"
+    },
+    {
+      "rule_id": "R11",
+      "dimension": "11",
+      "dimension_name": "信息密度",
+      "dimension_en": "Information density",
+      "evidence": {
+        "reference_id": "R1",
+        "observation": "红底与米白形内均低密度，海浪形成底部局部密集区。",
+        "kind": "observation_and_inference"
+      },
+      "confidence": {
+        "level": "high",
+        "reason": "单幅作品可见特征；跨主题稳定性未验证，非作者或工艺鉴定"
+      },
+      "relation": "保持大面积安静色域，将必要细节压缩为少数局部密度簇；由满空差异建立视觉节奏，不靠均匀装饰填充。",
+      "relation_en": "Preserve broad quiet color fields and concentrate necessary detail in a few localized clusters; create rhythm through dense-open contrast rather than uniform ornament.",
+      "purpose": "维持平面视觉语法与可读性",
+      "scope": "core",
+      "priority": "must",
+      "allowed_variation": "复杂内容先分组或拆页，信息图不得删减事实以追求留白。",
+      "check": "仍有连续呼吸区，细节区不会遍布整图。"
+    },
+    {
+      "rule_id": "R12",
+      "dimension": "12",
+      "dimension_name": "视觉锚点",
+      "dimension_en": "Visual anchors",
+      "evidence": {
+        "reference_id": "R1",
+        "observation": "米白巨形最醒目；小舟为二级叙事点；标题、海浪随后。",
+        "kind": "observation_and_inference"
+      },
+      "confidence": {
+        "level": "high",
+        "reason": "单幅作品可见特征；跨主题稳定性未验证，非作者或工艺鉴定"
+      },
+      "relation": "以面积、轮廓辨识与明度反差建立单一一级锚点，少量次级细节补充语义；文字和纹理服从主次关系。",
+      "relation_en": "Use area, recognizable contour and value contrast to establish one primary anchor; a few secondary cues enrich meaning, while lettering and texture obey the hierarchy.",
+      "purpose": "建立识别、叙事和主次关系",
+      "scope": "core",
+      "priority": "must",
+      "allowed_variation": "信息图可由主数据承担一级锚点；产品由关键识别轮廓承担。",
+      "check": "缩略图第一落点明确；不存在多个同权抢眼图形。"
+    },
+    {
+      "rule_id": "R13",
+      "dimension": "13",
+      "dimension_name": "视觉张力",
+      "dimension_en": "Visual tension",
+      "evidence": {
+        "reference_id": "R1",
+        "observation": "大/小、亮/暗、红/深蓝、静态形/动势曲线、满/空形成对照。",
+        "kind": "observation_and_inference"
+      },
+      "confidence": {
+        "level": "high",
+        "reason": "单幅作品可见特征；跨主题稳定性未验证，非作者或工艺鉴定"
+      },
+      "relation": "以少数强对立关系构成张力：巨形与小尺度参照（适用时）、亮形与暗面、静态轮廓与动态或规律性刻线、开阔底色与集中细节。",
+      "relation_en": "Build tension through a few strong oppositions: large emblem and small cue when applicable, light shape and dark field, static contour and dynamic or rhythmic marks, open ground and concentrated detail.",
+      "purpose": "建立识别、叙事和主次关系",
+      "scope": "core",
+      "priority": "must",
+      "allowed_variation": "具体动势和尺度组合随主题；不必同时出现每种对比。",
+      "check": "至少有亮暗与疏密两种明确对比，且叙事海报有主次尺度对照。"
+    },
+    {
+      "rule_id": "R14",
+      "dimension": "14",
+      "dimension_name": "版式与字体规范",
+      "dimension_en": "Typography and layout",
+      "evidence": {
+        "reference_id": "R1",
+        "observation": "顶部居中小型衬线引语、底部大号大写衬线标题及小副署名、浅边框。",
+        "kind": "observation_and_inference"
+      },
+      "confidence": {
+        "level": "medium",
+        "reason": "单幅作品可见特征；跨主题稳定性未验证，非作者或工艺鉴定"
+      },
+      "relation": "文字海报采用经典衬线视觉骨架、清楚的字号级差和独立文字区；浅色细边框可用于封闭式海报；只使用用户给出的文字，不编造标题引语。",
+      "relation_en": "For text-bearing posters use classic serif letterforms, distinct size hierarchy and reserved text zones; a slim pale border may frame a closed poster. Use only supplied text, inventing no titles or quotations.",
+      "purpose": "维持平面视觉语法与可读性",
+      "scope": "conditional",
+      "priority": "must",
+      "allowed_variation": "无文字任务关闭文字；信息图优先可读性，字体仅作为风格建议。",
+      "check": "文字准确、无伪字、无水印；不与主图竞争。"
+    },
+    {
+      "rule_id": "R15",
+      "dimension": "15",
+      "dimension_name": "图形符号几何约束",
+      "dimension_en": "Symbol geometry",
+      "evidence": {
+        "reference_id": "R1",
+        "observation": "大形依赖剪影边缘、小舟依赖最小识别特征、波纹长弧尖收。",
+        "kind": "observation_and_inference"
+      },
+      "confidence": {
+        "level": "high",
+        "reason": "单幅作品可见特征；跨主题稳定性未验证，非作者或工艺鉴定"
+      },
+      "relation": "符号优先保留拓扑、轮廓和最小识别特征；曲线或几何切面须随对象结构而变；负空间可承担识别但不强制双关。",
+      "relation_en": "Prioritize topology, contour and minimum identifying features in symbols; curves or geometric cuts follow object structure. Negative space may aid recognition without forcing a visual pun.",
+      "purpose": "维持平面视觉语法与可读性",
+      "scope": "core",
+      "priority": "must",
+      "allowed_variation": "图标与数据符号须保持一致编码，不改变对象类别或数据意义。",
+      "check": "主形辨识正确，无原图轮廓照搬。"
+    },
+    {
+      "rule_id": "R16",
+      "dimension": "16",
+      "dimension_name": "负向防跑偏禁令",
+      "dimension_en": "Negative constraints",
+      "evidence": {
+        "reference_id": "R1",
+        "observation": "参考不具备照片写实、3D高光、复杂多色渐变及现代霓虹。",
+        "kind": "observation_and_inference"
+      },
+      "confidence": {
+        "level": "high",
+        "reason": "单幅作品可见特征；跨主题稳定性未验证，非作者或工艺鉴定"
+      },
+      "relation": "禁止写实摄影、3D塑料质感、光追反射、复杂渐变、霓虹泛光、过重污损、细节堆砌、无关文案、水印和原参考题材残留；除非新主题明确要求，不生成鲸尾、小舟、海浪、原书名或引语。",
+      "relation_en": "Exclude photorealism, glossy 3D plastic, ray-traced reflections, complex gradients, neon bloom, excessive distress, detail clutter, unrelated text, watermarks and source-theme leakage. Do not introduce the whale tail, boat, waves, original title or quotation unless explicitly requested by the new brief.",
+      "purpose": "维持平面视觉语法与可读性",
+      "scope": "core",
+      "priority": "must",
+      "allowed_variation": "排除项不是禁用合理的新主题；以用户新主题为准。",
+      "check": "无未请求的来源内容与违和渲染。"
+    }
+  ],
+  "theme_slots": {
+    "subject": "{{subject}}",
+    "shape_state": "{{shape_state}}",
+    "setting": "{{setting}}",
+    "reading_task": "{{reading_task}}",
+    "supporting_field": "{{supporting_field}}",
+    "scale_cue": "{{scale_cue}}",
+    "focus_detail": "{{focus_detail}}",
+    "format": "{{format}}",
+    "literal_labels": "{{labels}}",
+    "carrier": "{{carrier}}"
+  },
+  "series_locks": [
+    "色彩角色及相对明度",
+    "平面剪影与边缘层级",
+    "局部磨蚀",
+    "主次疏密关系"
+  ],
+  "project_locked": [],
+  "theme_adaptation": [
+    "色域投影：将主题固有色映射到砖红、旧纸白、深蓝和从属灰四种角色；语义色或品牌锁定冲突时优先保护真实含义并记录替换。",
+    "材质转译：把金属、玻璃、织物、生物等转化成平面剪影、离散色块与少量刻线，而非模拟真实光泽。",
+    "疏密重排：先选择主题主形及必要参照，再压缩次级细节为局部簇；按画幅重排承载区和文字区，保留安静色域。",
+    "刻画重心：人物保留姿态，器物保留结构识别，建筑保留轮廓，信息图保留数据标尺；不添加原主题物件。"
+  ],
+  "open_questions": [
+    "真实作者、字体与印刷工艺未知",
+    "单幅样本无法证明跨作品稳定性",
+    "近景、无文字、复杂数据、横幅尚未实测",
+    "原图公开归档授权待确认"
+  ],
+  "validation": {
+    "generation": "not_generated",
+    "cross_theme": "not_tested",
+    "pure_text": "not_tested"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "style_id": "STYLE-CASE-001",
+  "style_version": "0.1.0",
+  "attempts": [],
+  "status": "not_generated",
+  "planned_tasks": [
+    {
+      "name": "同类原创克隆：深海守望",
+      "path": "clone_prompts",
+      "status": "not_tested"
+    },
+    {
+      "name": "跨题材迁移：雪山探险",
+      "path": "主题迁移测试/TEST-001-雪山探险",
+      "status": "not_tested"
+    },
+    {
+      "name": "跨品类迁移：便携收音机",
+      "path": "主题迁移测试/TEST-002-科技产品",
+      "status": "not_tested"
+    },
+    {
+      "name": "跨载体迁移：三阶段流程示意",
+      "path": "主题迁移测试/TEST-003-信息图形",
+      "status": "not_tested"
+    }
+  ],
+  "reference_conditioning": null,
+  "model": null,
+  "notes": "仅编制方案；无实际样图或模型参数。"
+}
