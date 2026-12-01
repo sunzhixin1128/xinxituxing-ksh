@@ -1,0 +1,157 @@
+{
+  "schema_version": "1.0",
+  "style_id": "STYLE-CASE-001",
+  "style_version": "0.1.0",
+  "mode": "theme_instance",
+  "lock_strength": "balanced",
+  "excluded_source_content": [
+    "original whale tail",
+    "original book title and quotation",
+    "exact source contour",
+    "rejected giant lighthouse icon and moon disk"
+  ],
+  "style": [
+    {
+      "id": "R01",
+      "dimension": "01",
+      "scope": "core",
+      "priority": "must",
+      "instruction": "Literary symbolic poster, not scenic illustration or logo design. Build meaning through one monumental metaphorical flat shape and a tiny narrative subject; simplify details but preserve rhythmic contours, environmental cuts and editorial typography."
+    },
+    {
+      "id": "R02",
+      "dimension": "02",
+      "scope": "core",
+      "priority": "must",
+      "instruction": "Three principal flat ink fields: muted gray brick red #96312D, aged gray ivory #DDD8C9, desaturated slightly violet near-black navy #282C41 / #252838; subordinate gray #8F9197. Avoid vermilion, yellow paper and teal navy. Reference approximate area ratio 50:17:31:2 is a same-format target only."
+    },
+    {
+      "id": "R03",
+      "dimension": "03",
+      "scope": "core",
+      "priority": "must",
+      "instruction": "Create light-dark relationships through flat ink fields, no modeled light-facing sides, cast shadows, gradients or glow. The symbolic light shape is a solid printed graphic, not an optical lighting effect."
+    },
+    {
+      "id": "R04",
+      "dimension": "04",
+      "scope": "conditional",
+      "priority": "must",
+      "instruction": "Use a three-part literary poster rhythm: small top quotation, central monumental emblem, dark lower environment and large title. Within the frame: quotation around y4–10%; emblem around y11–63%, spanning about 80–88% of width; dark supporting field begins around y62–65% and extends to bottom; reserve y90–98% for lettering. These are same-format trial targets, reflow for other carriers."
+    },
+    {
+      "id": "R05",
+      "dimension": "05",
+      "scope": "conditional",
+      "priority": "must",
+      "instruction": "Contrast the monumental emblem with a tiny narrative subject at the junction of emblem and environment, about 2–3% of image height, with readable gesture or narrative meaning; do not substitute ordinary perspective."
+    },
+    {
+      "id": "R06",
+      "dimension": "06",
+      "scope": "core",
+      "priority": "must",
+      "instruction": "Use a continuous hand-cut-paper-like closed emblem with sweeping curves and tapering transitions; avoid rigid right-angle assembly or mechanical icon design. Interior is predominantly uninterrupted ink. Build the supporting field from continuous dark masses and a coordinated group of flowing gray curved cuts of varied lengths and widths; no large white foam masses."
+    },
+    {
+      "id": "R07",
+      "dimension": "07",
+      "scope": "core",
+      "priority": "must",
+      "instruction": "Primary silhouette edges are clean but subtly hand-shaped; secondary flowing marks taper and interweave; tertiary fine wear fades locally. No uniform vector outline or blur."
+    },
+    {
+      "id": "R08",
+      "dimension": "08",
+      "scope": "core",
+      "priority": "must",
+      "instruction": "Keep the emblem interior highly simplified. Concentrate finish in the contour, tiny narrative cue and coherent lower group of flowing curves; avoid both three isolated mechanical slashes and complex realistic texture."
+    },
+    {
+      "id": "R09",
+      "dimension": "09",
+      "scope": "core",
+      "priority": "must",
+      "instruction": "Thin gray-ivory paper border, matte aged ink, sparse tiny specks, scratches and irregular local ink loss primarily at edges and a few emblem patches. Avoid thick yellow borders, continuous damage and uniform all-over noise."
+    },
+    {
+      "id": "R10",
+      "dimension": "10",
+      "scope": "conditional",
+      "priority": "must",
+      "instruction": "Make the monumental form a visual metaphor of the theme, with a tiny narrative subject connected to its base. The environment is a rhythmic graphic support, not a rendering of a literal scene."
+    },
+    {
+      "id": "R11",
+      "dimension": "11",
+      "scope": "core",
+      "priority": "must",
+      "instruction": "Zone density: quiet red ground and emblem interior, coordinated curved density in the lower environment, then a quiet bottom text zone. Do not impose uniform minimalism or full-field texture."
+    },
+    {
+      "id": "R12",
+      "dimension": "12",
+      "scope": "core",
+      "priority": "must",
+      "instruction": "One primary anchor: the monumental light metaphor. The tiny narrative cue is secondary, with lower flowing cuts and title following. No independent moon or sun disk or competing bright masses."
+    },
+    {
+      "id": "R13",
+      "dimension": "13",
+      "scope": "core",
+      "priority": "must",
+      "instruction": "Create narrative tension through monumental/tiny, light/dark, quiet emblem/flowing environmental cuts, open upper field/denser lower field; subordinate lettering to graphic hierarchy."
+    },
+    {
+      "id": "R14",
+      "dimension": "14",
+      "scope": "conditional",
+      "priority": "must",
+      "instruction": "For literary posters retain centered two-line small classic serif text at top, centered large uppercase serif title and small subtitle at bottom; gray-ivory type, distinct spacing, no decorative side rules. Print only supplied text; disable text only for explicitly text-free carriers."
+    },
+    {
+      "id": "R15",
+      "dimension": "15",
+      "scope": "core",
+      "priority": "must",
+      "instruction": "Redesign the metaphorical contour for the new theme, preserving organic curves and tapering relationships; never treat the original whale tail or the rejected literal lighthouse icon as a fixed form."
+    },
+    {
+      "id": "R16",
+      "dimension": "16",
+      "scope": "core",
+      "priority": "must",
+      "instruction": "Exclude photography, 3D lighting, gradients, realistic architectural details, moon disks, white surf foam, modern icon aesthetics, heavy distress, unrelated text, watermarks and decorative rules around type. Theme-specific exclusions are for this trial only."
+    }
+  ],
+  "adaptation": [
+    "Palette projection: map subject colors into brick red, aged ivory, navy and subordinate gray roles; protect semantic or brand-locked colors if necessary and record substitutions.",
+    "Material translation: convert metal, glass, textile or biological surfaces into flat silhouettes, discrete color fields and sparse cuts rather than realistic gloss.",
+    "Density reflow: choose the emblem and necessary cue first, cluster subordinate detail, then reflow supporting and text zones for the aspect ratio while preserving quiet fields.",
+    "Focus mapping: preserve character gesture, product identity, architectural silhouette or data scale as appropriate; do not introduce source-theme objects."
+  ],
+  "theme": {
+    "subject": "A monumental gray-ivory guiding-light metaphor for a lighthouse. The light is a single organic flared fan-like paper-cut form, broad across the upper image, with curved sides tapering down toward a tiny lighthouse at the horizon. No whale-tail shape and no giant literal lighthouse building.",
+    "shape_state": "One continuous organic pale silhouette with a broad top and smoothly tapering sides, no interior marks; the small lighthouse is a minimal dark navy silhouette.",
+    "setting": "A continuous muted gray brick-red sky with reserved upper quotation space.",
+    "reading_task": "Narrative metaphor connecting immense guiding light to a tiny lighthouse.",
+    "supporting_field": "Near-black navy sea occupies the lower approximately 37%, with a coherent group of flowing interweaving irregular gray curved cuts; quiet navy title zone at bottom.",
+    "scale_cue": "One tiny lighthouse and a still smaller walker at the junction of the light form and sea.",
+    "focus_detail": "Light contour, tiny narrative cue, gray flowing sea marks.",
+    "format": "Portrait approximately 2:3 with thin gray-ivory paper border",
+    "literal_labels": {
+      "top": [
+        "Beyond the Horizon",
+        "There Is Always a Light."
+      ],
+      "title": "THE LIGHTHOUSE",
+      "subtitle": "A JOURNEY AT SEA",
+      "ornamental_rules": false
+    },
+    "carrier": "Minimal vintage literary narrative poster"
+  },
+  "conditional_note": "Activate R04/R05/R10/R14 according to carrier; for infographics prioritize factual data, semantic color, sequence and readability; R12 may be fulfilled by the overall process as primary anchor.",
+  "output": "Generate exactly one standalone poster with specified lettering, no decorative rules around text, no presentation board.",
+  "calibration_revision": "CLONE-001-calibration-03",
+  "calibration_status": "candidate_not_validated"
+}

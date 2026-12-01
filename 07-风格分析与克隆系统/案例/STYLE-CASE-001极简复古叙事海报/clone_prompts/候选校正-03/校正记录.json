@@ -1,0 +1,95 @@
+{
+  "revision": "CLONE-001-calibration-03",
+  "status": "candidate_not_validated",
+  "user_verdict": "fail",
+  "rejected_generation": "4cb093c9-abea-49c0-a309-f4551baa96c9",
+  "observations": [
+    "用户明确反馈更加失败。",
+    "过度简化为硬边灯塔图标，未形成原图的文学隐喻。",
+    "错误删除排版，底部深色场偏小，灰色线条过少而机械。",
+    "保留单一主锚点、平涂限色、微小叙事点，重建有机轮廓、局部密度及文字层级。"
+  ],
+  "change_scope": "同类海报候选规则与灯塔实例；仍未更新正式通用档案。",
+  "rules": [
+    {
+      "id": "R01",
+      "zh": "文学象征海报，而非风景插画或标志设计。以单个巨大的、具有隐喻意义的平面形体和微小叙事对象建立关系；简化细节但保留富有节奏的轮廓、环境刻线及编辑排版。",
+      "en": "Literary symbolic poster, not scenic illustration or logo design. Build meaning through one monumental metaphorical flat shape and a tiny narrative subject; simplify details but preserve rhythmic contours, environmental cuts and editorial typography."
+    },
+    {
+      "id": "R02",
+      "zh": "三大平涂色域：灰调暗砖红 #96312D，灰调旧纸白 #DDD8C9，低饱和略紫的近黑海军蓝 #282C41 / #252838；辅助灰 #8F9197。避免鲜橙红、黄纸、青蓝。参照面积约50:17:31:2，仅为同类竖幅目标。",
+      "en": "Three principal flat ink fields: muted gray brick red #96312D, aged gray ivory #DDD8C9, desaturated slightly violet near-black navy #282C41 / #252838; subordinate gray #8F9197. Avoid vermilion, yellow paper and teal navy. Reference approximate area ratio 50:17:31:2 is a same-format target only."
+    },
+    {
+      "id": "R03",
+      "zh": "以平面色块构成亮暗，不表现受光侧面、真实投影、渐变或光晕。象征光形本身是实色印刷图形，不是光学照明效果。",
+      "en": "Create light-dark relationships through flat ink fields, no modeled light-facing sides, cast shadows, gradients or glow. The symbolic light shape is a solid printed graphic, not an optical lighting effect."
+    },
+    {
+      "id": "R04",
+      "zh": "文学海报采用上部小引语、中部巨形、底部深色环境与大标题的三段式垂直节奏。以内框为基准：引语约4–10%高处，巨形约11–63%高处、跨度约80–88%画宽，深色承载面从约62–65%高处延伸到底部；底部约90–98%高处留独立文字区。比例为同类试作目标，跨载体可重排。",
+      "en": "Use a three-part literary poster rhythm: small top quotation, central monumental emblem, dark lower environment and large title. Within the frame: quotation around y4–10%; emblem around y11–63%, spanning about 80–88% of width; dark supporting field begins around y62–65% and extends to bottom; reserve y90–98% for lettering. These are same-format trial targets, reflow for other carriers."
+    },
+    {
+      "id": "R05",
+      "zh": "巨形与微小叙事对象形成悬殊尺度，微小对象位于巨形底部与环境交界，约占画高2–3%，须有明确动作或叙事意义；不以常规远近透视替代。",
+      "en": "Contrast the monumental emblem with a tiny narrative subject at the junction of emblem and environment, about 2–3% of image height, with readable gesture or narrative meaning; do not substitute ordinary perspective."
+    },
+    {
+      "id": "R06",
+      "zh": "主形为手工剪纸般连贯的闭合轮廓，大曲线与收束转折形成节奏，避免生硬直角拼接或机械图标；内部主要为完整色面。承载区由深色连续大块及多条长短、宽窄不同的流动灰色弧形刻线组成，细节有组织，不画大块白色泡沫。",
+      "en": "Use a continuous hand-cut-paper-like closed emblem with sweeping curves and tapering transitions; avoid rigid right-angle assembly or mechanical icon design. Interior is predominantly uninterrupted ink. Build the supporting field from continuous dark masses and a coordinated group of flowing gray curved cuts of varied lengths and widths; no large white foam masses."
+    },
+    {
+      "id": "R07",
+      "zh": "一级剪影轮廓干净而略具手工不规则，二级流线尖收且相互穿插，三级细磨点轻微消隐。无均匀矢量描边和模糊。",
+      "en": "Primary silhouette edges are clean but subtly hand-shaped; secondary flowing marks taper and interweave; tertiary fine wear fades locally. No uniform vector outline or blur."
+    },
+    {
+      "id": "R08",
+      "zh": "主体内部高度概括，完成度集中于主轮廓、微小叙事点和底部连续曲线群；底部不能只剩孤立三条机械刻线，也不能变成复杂写实纹理。",
+      "en": "Keep the emblem interior highly simplified. Concentrate finish in the contour, tiny narrative cue and coherent lower group of flowing curves; avoid both three isolated mechanical slashes and complex realistic texture."
+    },
+    {
+      "id": "R09",
+      "zh": "薄灰白纸边，哑光旧墨，稀疏细小斑点、擦痕、少量不规则掉墨，主要分布在边缘及局部主形表面。避免粗厚泛黄边框、连续破损和均匀满版噪声。",
+      "en": "Thin gray-ivory paper border, matte aged ink, sparse tiny specks, scratches and irregular local ink loss primarily at edges and a few emblem patches. Avoid thick yellow borders, continuous damage and uniform all-over noise."
+    },
+    {
+      "id": "R10",
+      "zh": "让大形成为主题的视觉隐喻，微小对象与其底部发生叙事联系；环境是有节奏的图形承载层，不是对实景的再现。",
+      "en": "Make the monumental form a visual metaphor of the theme, with a tiny narrative subject connected to its base. The environment is a rhythmic graphic support, not a rendering of a literal scene."
+    },
+    {
+      "id": "R11",
+      "zh": "疏密关系分区：红底与主体内部安静，底部环境有组织的曲线密度，底端文字区重新安静。不是整幅统一极简或均匀铺满纹理。",
+      "en": "Zone density: quiet red ground and emblem interior, coordinated curved density in the lower environment, then a quiet bottom text zone. Do not impose uniform minimalism or full-field texture."
+    },
+    {
+      "id": "R12",
+      "zh": "唯一一级锚点为巨大浅色隐喻形；微小叙事点是第二落点，底部流线及标题是后续落点。禁止独立大月轮、太阳盘及与主形争夺注意力的亮块。",
+      "en": "One primary anchor: the monumental light metaphor. The tiny narrative cue is secondary, with lower flowing cuts and title following. No independent moon or sun disk or competing bright masses."
+    },
+    {
+      "id": "R13",
+      "zh": "巨大/微小、亮/暗、平静剪影/流动环境刻线、上疏/下密形成叙事张力；图形与文字有主次而非平权。",
+      "en": "Create narrative tension through monumental/tiny, light/dark, quiet emblem/flowing environmental cuts, open upper field/denser lower field; subordinate lettering to graphic hierarchy."
+    },
+    {
+      "id": "R14",
+      "zh": "默认文学海报保留顶部居中两行小型经典衬线文字和底部居中大写衬线标题、小型副标题；字色灰米白，独立留白，字旁无装饰横线。只印任务给定文字，无文字载体才关闭。",
+      "en": "For literary posters retain centered two-line small classic serif text at top, centered large uppercase serif title and small subtitle at bottom; gray-ivory type, distinct spacing, no decorative side rules. Print only supplied text; disable text only for explicitly text-free carriers."
+    },
+    {
+      "id": "R15",
+      "zh": "按新主题重新设计隐喻轮廓，保留有机曲线和收束关系，绝不把原图鲸尾或旧失败图灯塔图标当作固定形状。",
+      "en": "Redesign the metaphorical contour for the new theme, preserving organic curves and tapering relationships; never treat the original whale tail or the rejected literal lighthouse icon as a fixed form."
+    },
+    {
+      "id": "R16",
+      "zh": "禁止摄影、三维光影、渐变、写实建筑细节、月轮、白色泡沫浪花、现代图标感、过度磨损、无关文字、水印和文字旁装饰线。主题特定排除项仅用于本次试作。",
+      "en": "Exclude photography, 3D lighting, gradients, realistic architectural details, moon disks, white surf foam, modern icon aesthetics, heavy distress, unrelated text, watermarks and decorative rules around type. Theme-specific exclusions are for this trial only."
+    }
+  ]
+}

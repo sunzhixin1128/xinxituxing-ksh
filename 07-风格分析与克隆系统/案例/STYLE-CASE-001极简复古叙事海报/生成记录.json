@@ -37,6 +37,15 @@
       ],
       "image_archive": "not_uploaded",
       "calibration": "CLONE-001-calibration-02"
+    },
+    {
+      "attempt_id": "CLONE-001-calibration-02-retest",
+      "image_generation_id": "4cb093c9-abea-49c0-a309-f4551baa96c9",
+      "review": "fail",
+      "user_verdict": "fail",
+      "image_archive": "not_uploaded",
+      "reason": "硬边图标化、排版缺失、底部节奏与比例失衡",
+      "calibration": "CLONE-001-calibration-03"
     }
   ],
   "status": "calibration_in_progress",
