@@ -1,0 +1,152 @@
+{
+  "style_id": "petrol-amber-backlight",
+  "style_version": "0.1",
+  "references": [
+    {
+      "id": "R1",
+      "role": "用户提供的作品级风格与构图参考"
+    }
+  ],
+  "dimensions": [
+    {
+      "name": "风格本体",
+      "status": "applicable",
+      "observation": "叙事性夜景绘画"
+    },
+    {
+      "name": "色彩",
+      "status": "applicable",
+      "observation": "冷域包暖域"
+    },
+    {
+      "name": "光线",
+      "status": "applicable",
+      "observation": "上方点光扩成背光面"
+    },
+    {
+      "name": "构图",
+      "status": "applicable",
+      "observation": "偏右纵轴与下方横切"
+    },
+    {
+      "name": "尺度",
+      "status": "applicable",
+      "observation": "小人对大光场"
+    },
+    {
+      "name": "造型",
+      "status": "applicable",
+      "observation": "不透明块面"
+    },
+    {
+      "name": "边缘",
+      "status": "applicable",
+      "observation": "实轮廓与消隐边"
+    },
+    {
+      "name": "完成度",
+      "status": "applicable",
+      "observation": "主体轮廓清楚、楼窗省略"
+    },
+    {
+      "name": "纹理",
+      "status": "applicable",
+      "observation": "局部刮擦与露底"
+    },
+    {
+      "name": "主体",
+      "status": "applicable",
+      "observation": "静立剪影"
+    },
+    {
+      "name": "信息密度",
+      "status": "applicable",
+      "observation": "交界密、天空疏"
+    },
+    {
+      "name": "锚点",
+      "status": "applicable",
+      "observation": "灯芯最亮、人物承载故事"
+    },
+    {
+      "name": "张力",
+      "status": "applicable",
+      "observation": "竖光对横街、大亮面对小暗形"
+    }
+  ],
+  "rules": [
+    {
+      "rule_id": "S1",
+      "dimension": "色彩",
+      "evidence": "R1 左上冷蓝天空与中心橙雾。",
+      "confidence": "高（可见关系）；跨题材尚待验证",
+      "relation": "让石油蓝和蓝黑占据大面积，将饱和橙集中为偏轴连续色域，仅在源头点少量明黄。",
+      "purpose": "缩略图中仅一个主暖区。",
+      "scope": "core",
+      "priority": "must",
+      "allowed_variation": "辅色、载体可变",
+      "check": "缩略图中仅一个主暖区。"
+    },
+    {
+      "rule_id": "S2",
+      "dimension": "构图",
+      "evidence": "R1 灯、伞、人影与倒影聚在右侧三分线附近。",
+      "confidence": "高（可见关系）；跨题材尚待验证",
+      "relation": "竖幅；以两侧暗块框住偏右的纵向光场，小主体落在其下段，在脚边设置窄水平分界。",
+      "purpose": "焦点、分界与光场相交。",
+      "scope": "project_locked",
+      "priority": "must",
+      "allowed_variation": "同题样张锁定；换画幅需重测",
+      "check": "焦点、分界与光场相交。"
+    },
+    {
+      "rule_id": "S3",
+      "dimension": "边缘",
+      "evidence": "R1 伞沿、肩部锐利；左楼逐渐没入雾。",
+      "confidence": "高（可见关系）；跨题材尚待验证",
+      "relation": "用可读的深剪影切入亮底，保留外轮廓和少量内部细节；让远处边缘融入底色。",
+      "purpose": "缩小后仍认得主体。",
+      "scope": "core",
+      "priority": "must",
+      "allowed_variation": "主体形状可换",
+      "check": "缩小后仍认得主体。"
+    },
+    {
+      "rule_id": "S4",
+      "dimension": "造型与纹理",
+      "evidence": "R1 墙面、光区交界和地面可见残缺色片及擦痕。",
+      "confidence": "高（可见关系）；跨题材尚待验证",
+      "relation": "用不透明色面叠压形体；在转折和交界处局部擦破、露底，大面积暗部保持安静。",
+      "purpose": "纹理集中在交界；暗部仍成块。",
+      "scope": "core",
+      "priority": "must",
+      "allowed_variation": "肌理强弱可调",
+      "check": "纹理集中在交界；暗部仍成块。"
+    },
+    {
+      "rule_id": "S5",
+      "dimension": "倒影",
+      "evidence": "R1 人物下方暗影沿同轴伸长，被橙、蓝横痕截断。",
+      "confidence": "高（可见关系）；跨题材尚待验证",
+      "relation": "遇到反射面时，将上下光色和暗影对齐，再纵向拉长、横向切碎，向下逐渐漏出底色。",
+      "purpose": "能追溯来源，影形边缘比实体更散。",
+      "scope": "conditional",
+      "priority": "must",
+      "allowed_variation": "新场景有反射面时启用",
+      "check": "能追溯来源，影形边缘比实体更散。"
+    }
+  ],
+  "theme_slots": [
+    "{{subject}}",
+    "{{setting}}"
+  ],
+  "series_locks": [
+    "冷暖分工",
+    "实体与背景的边缘层级",
+    "选择性肌理"
+  ],
+  "open_questions": [
+    "原作媒材及工具未经证实",
+    "跨主题适用范围待实图验证"
+  ]
+}
