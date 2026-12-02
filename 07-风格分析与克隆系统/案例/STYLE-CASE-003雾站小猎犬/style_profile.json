@@ -1,0 +1,94 @@
+{
+  "style_id": "mist-snapshot",
+  "style_version": "0.1",
+  "references": [
+    "R1 用户提供的方幅钢盔小猫"
+  ],
+  "dimensions": {
+    "风格本体": "柔焦快照感",
+    "色彩": "脸暖景灰",
+    "光线": "散射软光",
+    "构图": "左近右远",
+    "尺度": "大脸小景",
+    "造型": "自然脸部比例",
+    "边缘": "盔沿可辨、远景消隐",
+    "完成度": "五官优先",
+    "纹理": "哑光盔面与细软毛皮",
+    "主体": "直视静止",
+    "信息密度": "上方疏、面部密",
+    "锚点": "双眼",
+    "张力": "幼小面孔与沉重装备"
+  },
+  "rules": [
+    {
+      "rule_id": "R01",
+      "relation": "方幅平视，正脸偏左，双眼靠近画幅中线；肩胸出底边。",
+      "evidence": "R1 猫眼约在半高，脸靠左",
+      "confidence": "高（图中直接可见）",
+      "purpose": "预留环境一侧",
+      "scope": "core",
+      "priority": "must",
+      "allowed_variation": "随主题调整具体物种、器物与色相，保持此项关系",
+      "check": "缩小后脸先于背景可读"
+    },
+    {
+      "rule_id": "R02",
+      "relation": "过大的哑光帽饰框住眼睛，动物闭嘴直视，保持自然比例。",
+      "evidence": "R1 盔沿跨过前额，猫平视",
+      "confidence": "高（图中直接可见）",
+      "purpose": "建立安静的反差",
+      "scope": "core",
+      "priority": "must",
+      "allowed_variation": "随主题调整具体物种、器物与色相，保持此项关系",
+      "check": "帽沿不遮双眼"
+    },
+    {
+      "rule_id": "R03",
+      "relation": "右后方只留一个小剪影交代地点，上方留浅色空气。",
+      "evidence": "R1 右后方车辆隔着灰雾",
+      "confidence": "高（图中直接可见）",
+      "purpose": "第二眼读出地点",
+      "scope": "core",
+      "priority": "must",
+      "allowed_variation": "随主题调整具体物种、器物与色相，保持此项关系",
+      "check": "远物仅有一个"
+    },
+    {
+      "rule_id": "R04",
+      "relation": "脸部留少许暖色，背景灰褐；阴天漫射光，双眼与帽下阴影最深。",
+      "evidence": "R1 暖褐猫脸、深灰盔沿、浅灰天空",
+      "confidence": "高（图中直接可见）",
+      "purpose": "分离主体与环境",
+      "scope": "core",
+      "priority": "must",
+      "allowed_variation": "随主题调整具体物种、器物与色相，保持此项关系",
+      "check": "阴影柔软且脸部最暖"
+    },
+    {
+      "rule_id": "R05",
+      "relation": "全图轻微软焦，面部可读，远景只辨大轮廓；不加文字。",
+      "evidence": "R1 胡须柔软，车辆细节消失",
+      "confidence": "高（图中直接可见）",
+      "purpose": "统一快照质感",
+      "scope": "core",
+      "priority": "must",
+      "allowed_variation": "随主题调整具体物种、器物与色相，保持此项关系",
+      "check": "远景弱于近景"
+    }
+  ],
+  "theme_slots": [
+    "subject",
+    "headwear",
+    "setting",
+    "distant_object"
+  ],
+  "series_locks": [
+    "1:1",
+    "左脸右景",
+    "低饱和",
+    "直视"
+  ],
+  "open_questions": [
+    "真实镜头、滤镜、拍摄年代与制作方式未知"
+  ]
+}
