@@ -34,7 +34,6 @@
 | [08-视觉编码与设计系统](08-视觉编码与设计系统/00-视觉编码总纲与通道决策矩阵.md) | 视觉变量、职能配色、字阶、网格与编码配方 |
 | [09-视觉叙事与隐喻架构](09-视觉叙事与隐喻架构/00-视觉叙事总纲与三层阅读路径.md) | 三层阅读路径、叙事骨架、视觉隐喻与图文分工 |
 | [10-信息轮盘测定](10-信息轮盘测定/00-信息轮盘概念与评估体系.md) | 六轴十二极轮盘、人工评分、前检与终测 |
-| [99-信息图形设计项目](99-信息图形设计项目/00-项目索引与建档规范.md) | 具体项目的调研、数据、资产、过程稿与交付物 |
 
 首次拆解一张图，可按学生引导依次记录来源、主导数据关系、编码和阅读路径，再用轮盘做读者测试。[网页版读图引导](00-信息图形设计链路/04-网页版大模型案例分析学生引导.md) · [信息轮盘测定表](10-信息轮盘测定/01-信息轮盘测定表与诊断模板.md)
 
@@ -67,8 +66,8 @@
 
 | 参考文件 | 本次核对 | 本库落点 | 文件内容 |
 |---|---|---|---|
-| [01-跨系统配合链路.md](https://github.com/fengbaifan/Infographic-Style-Repository/blob/de791bce5cc94f84cef9c022d04c5930cf2c1912/00-%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E8%AE%BE%E8%AE%A1%E9%93%BE%E8%B7%AF/01-%E8%B7%A8%E7%B3%BB%E7%BB%9F%E9%85%8D%E5%90%88%E9%93%BE%E8%B7%AF.md) | 校正跨系统流程图中的画风调用和轮盘前检、终测入口 | [查看](00-%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E8%AE%BE%E8%AE%A1%E9%93%BE%E8%B7%AF/01-%E8%B7%A8%E7%B3%BB%E7%BB%9F%E9%85%8D%E5%90%88%E9%93%BE%E8%B7%AF.md) | 目录文档、一、各系统独立案例与分向经验提取（经验沉淀层）、二、正向项目调度链路（在 `99` 开展具体项目时如何调度 `01–07`） |
-| [02-九阶段设计流程规范.md](https://github.com/fengbaifan/Infographic-Style-Repository/blob/de791bce5cc94f84cef9c022d04c5930cf2c1912/00-%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E8%AE%BE%E8%AE%A1%E9%93%BE%E8%B7%AF/02-%E4%B9%9D%E9%98%B6%E6%AE%B5%E8%AE%BE%E8%AE%A1%E6%B5%81%E7%A8%8B%E8%A7%84%E8%8C%83.md) | 按本库专题编号校正各阶段的资料检索与回写范围 | [查看](00-%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E8%AE%BE%E8%AE%A1%E9%93%BE%E8%B7%AF/02-%E4%B9%9D%E9%98%B6%E6%AE%B5%E8%AE%BE%E8%AE%A1%E6%B5%81%E7%A8%8B%E8%A7%84%E8%8C%83.md) | 阶段总览与 `99` 项目目录映射、各阶段执行细则、阶段 01｜前期调研（归档：`01-调研与问题定义/`） |
+| [01-跨系统配合链路.md](https://github.com/fengbaifan/Infographic-Style-Repository/blob/de791bce5cc94f84cef9c022d04c5930cf2c1912/00-%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E8%AE%BE%E8%AE%A1%E9%93%BE%E8%B7%AF/01-%E8%B7%A8%E7%B3%BB%E7%BB%9F%E9%85%8D%E5%90%88%E9%93%BE%E8%B7%AF.md) | 校正跨系统流程图中的画风调用和轮盘前检、终测入口 | [查看](00-%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E8%AE%BE%E8%AE%A1%E9%93%BE%E8%B7%AF/01-%E8%B7%A8%E7%B3%BB%E7%BB%9F%E9%85%8D%E5%90%88%E9%93%BE%E8%B7%AF.md) | 目录文档、一、各系统独立案例与分向经验提取（经验沉淀层）、二、正向项目调度链路（在 `06` 开展具体项目时如何调度 `01–07`） |
+| [02-九阶段设计流程规范.md](https://github.com/fengbaifan/Infographic-Style-Repository/blob/de791bce5cc94f84cef9c022d04c5930cf2c1912/00-%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E8%AE%BE%E8%AE%A1%E9%93%BE%E8%B7%AF/02-%E4%B9%9D%E9%98%B6%E6%AE%B5%E8%AE%BE%E8%AE%A1%E6%B5%81%E7%A8%8B%E8%A7%84%E8%8C%83.md) | 按本库专题编号校正各阶段的资料检索与回写范围 | [查看](00-%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E8%AE%BE%E8%AE%A1%E9%93%BE%E8%B7%AF/02-%E4%B9%9D%E9%98%B6%E6%AE%B5%E8%AE%BE%E8%AE%A1%E6%B5%81%E7%A8%8B%E8%A7%84%E8%8C%83.md) | 阶段总览与 `06` 项目目录映射、各阶段执行细则、阶段 01｜前期调研（归档：`01-调研与问题定义/`） |
 | [03-设计规范与数字资产前置原则.md](https://github.com/fengbaifan/Infographic-Style-Repository/blob/de791bce5cc94f84cef9c022d04c5930cf2c1912/00-%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E8%AE%BE%E8%AE%A1%E9%93%BE%E8%B7%AF/03-%E8%AE%BE%E8%AE%A1%E8%A7%84%E8%8C%83%E4%B8%8E%E6%95%B0%E5%AD%97%E8%B5%84%E4%BA%A7%E5%89%8D%E7%BD%AE%E5%8E%9F%E5%88%99.md) | 校正数字资产流程图的画风调用位置和经验回写范围 | [查看](00-%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E8%AE%BE%E8%AE%A1%E9%93%BE%E8%B7%AF/03-%E8%AE%BE%E8%AE%A1%E8%A7%84%E8%8C%83%E4%B8%8E%E6%95%B0%E5%AD%97%E8%B5%84%E4%BA%A7%E5%89%8D%E7%BD%AE%E5%8E%9F%E5%88%99.md) | 一、为什么必须先做规范与资产、二、第一步：先立设计规范（Design System，阶段 06 起草 → 阶段 07 冻结）、三、第二步：再产分项数字资产（两种协同模式 ＋ 按体裁裁剪） |
 | [04-网页版大模型案例分析学生引导.md](https://github.com/fengbaifan/Infographic-Style-Repository/blob/de791bce5cc94f84cef9c022d04c5930cf2c1912/00-%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E8%AE%BE%E8%AE%A1%E9%93%BE%E8%B7%AF/04-%E7%BD%91%E9%A1%B5%E7%89%88%E5%A4%A7%E6%A8%A1%E5%9E%8B%E6%A1%88%E4%BE%8B%E5%88%86%E6%9E%90%E5%AD%A6%E7%94%9F%E5%BC%95%E5%AF%BC.md) | 校正学生读图流程中的轮盘、风格字段与案例检索入口 | [查看](00-%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E8%AE%BE%E8%AE%A1%E9%93%BE%E8%B7%AF/04-%E7%BD%91%E9%A1%B5%E7%89%88%E5%A4%A7%E6%A8%A1%E5%9E%8B%E6%A1%88%E4%BE%8B%E5%88%86%E6%9E%90%E5%AD%A6%E7%94%9F%E5%BC%95%E5%AF%BC.md) | 一、开始前先记住「三条新手铁律」、二、开工前 2 分钟准备与「最终存到哪」、一表看懂：8 步产出什么文档、存在哪里（以 `02` 完整案例为例） |
 
@@ -261,7 +260,7 @@
 
 | 参考文件 | 本次核对 | 本库落点 | 文件内容 |
 |---|---|---|---|
-| [00-项目索引与建档规范.md](https://github.com/fengbaifan/Infographic-Style-Repository/blob/de791bce5cc94f84cef9c022d04c5930cf2c1912/99-%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E8%AE%BE%E8%AE%A1%E9%A1%B9%E7%9B%AE/00-%E9%A1%B9%E7%9B%AE%E7%B4%A2%E5%BC%95%E4%B8%8E%E5%BB%BA%E6%A1%A3%E8%A7%84%E8%8C%83.md) | 已覆盖项目建档、九阶段目录和八项说明，更新本库风格档案与信息轮盘的调用位置 | [查看](99-%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E8%AE%BE%E8%AE%A1%E9%A1%B9%E7%9B%AE/00-%E9%A1%B9%E7%9B%AE%E7%B4%A2%E5%BC%95%E4%B8%8E%E5%BB%BA%E6%A1%A3%E8%A7%84%E8%8C%83.md) | 单项目建档规则、`00-项目说明.md` 极简标准结构（8 项）、项目索引总表 |
+| [00-项目索引与建档规范.md](https://github.com/fengbaifan/Infographic-Style-Repository/blob/de791bce5cc94f84cef9c022d04c5930cf2c1912/99-%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E8%AE%BE%E8%AE%A1%E9%A1%B9%E7%9B%AE/00-%E9%A1%B9%E7%9B%AE%E7%B4%A2%E5%BC%95%E4%B8%8E%E5%BB%BA%E6%A1%A3%E8%A7%84%E8%8C%83.md) | 已覆盖项目建档、九阶段目录和八项说明，更新本库风格档案与信息轮盘的调用位置 | [查看](06-XXX%E4%B8%BB%E9%A2%98%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E8%AE%BE%E8%AE%A1/00-%E9%A1%B9%E7%9B%AE%E7%B4%A2%E5%BC%95%E4%B8%8E%E5%BB%BA%E6%A1%A3%E8%A7%84%E8%8C%83.md) | 单项目建档规则、`00-项目说明.md` 极简标准结构（8 项）、项目索引总表 |
 
 </details>
 
