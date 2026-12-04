@@ -4,5 +4,5 @@
 
 | 档案 | 内容 |
 | --- | --- |
-| [CASE-0022](CASE-0022/README.md) | 图例 0022 |
-| [CASE-0023](CASE-0023/README.md) | 图例 0023 |
+| [CASE-0022](CASE-0022/README.md) | 金融需求层次 |
+| [CASE-0023](CASE-0023/README.md) | 生命生物量 |

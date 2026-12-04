@@ -4,5 +4,5 @@
 
 | 档案 | 内容 |
 | --- | --- |
-| [CASE-0034](CASE-0034/README.md) | 图例 0034 |
-| [CASE-0035](CASE-0035/README.md) | 图例 0035 |
+| [CASE-0034](CASE-0034/README.md) | 皇家车站酒店大事记 |
+| [CASE-0035](CASE-0035/README.md) | 海报设计史 |

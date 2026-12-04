@@ -4,5 +4,5 @@
 
 | 档案 | 内容 |
 | --- | --- |
-| [CASE-0026](CASE-0026/README.md) | 图例 0026 |
-| [CASE-0027](CASE-0027/README.md) | 图例 0027 |
+| [CASE-0026](CASE-0026/README.md) | 字体分类系统 |
+| [CASE-0027](CASE-0027/README.md) | 字体分类拟人图 |

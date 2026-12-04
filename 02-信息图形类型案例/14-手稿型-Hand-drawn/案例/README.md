@@ -4,5 +4,5 @@
 
 | 档案 | 内容 |
 | --- | --- |
-| [CASE-0032](CASE-0032/README.md) | 图例 0032 |
-| [CASE-0033](CASE-0033/README.md) | 图例 0033 |
+| [CASE-0032](CASE-0032/README.md) | 五条写作笔记 |
+| [CASE-0033](CASE-0033/README.md) | Sketchnote图解笔记 |

@@ -4,6 +4,6 @@
 
 | 档案 | 内容 |
 | --- | --- |
-| [CASE-0006](CASE-0006/README.md) | 图例 0006 |
-| [CASE-0007](CASE-0007/README.md) | 图例 0007 |
-| [CASE-0008](CASE-0008/README.md) | 图例 0008 |
+| [CASE-0006](CASE-0006/README.md) | 披头士成员资料 |
+| [CASE-0007](CASE-0007/README.md) | 报刊纵向路径图 |
+| [CASE-0008](CASE-0008/README.md) | 文字与人体轮廓海报 |

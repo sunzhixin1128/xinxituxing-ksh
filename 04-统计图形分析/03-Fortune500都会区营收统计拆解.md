@@ -22,3 +22,7 @@
 3. 用原图标签核对首位与相近名次，检查零基线与金额单位。保留地图承担地理定位，通过同一地名或编号往返核对。该模块是验证精确比较的重制方案。 [条形图维度](https://github.com/rawgraphs/rawgraphs-charts/blob/265a80e0da305c17df06f6a175713b8dbcbbb2bc/src/barchart/dimensions.js) · [聚合实现](https://github.com/rawgraphs/rawgraphs-charts/blob/265a80e0da305c17df06f6a175713b8dbcbbb2bc/src/barchart/mapping.js)
 
 若仍采用面积编码的圆标，应在重制稿中写明面积与营收的比例，用参考半径乘以「当前营收 ÷ 参考营收」的平方根。可请读者各做两个任务，先比较金额相近的两个都会区，再定位其中一个都会区，分别观察比较和追踪是否准确。
+
+## 地图到汇总值的复核
+
+逐项核对榜单期次、营收单位与都会区键，再从排名标记回到对应地图锚点。 [案例证据](../02-%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E7%B1%BB%E5%9E%8B%E6%A1%88%E4%BE%8B/07-%E5%9C%B0%E6%A0%87%E5%9E%8B-Location/%E6%A1%88%E4%BE%8B/CASE-0001-Fortune500%E9%83%BD%E5%B8%82%E5%9C%88%E8%90%A5%E6%94%B6%E5%88%86%E5%B8%83/02-%E5%9F%BA%E7%A1%80%E6%95%B0%E6%8D%AE%E9%9B%86.md)

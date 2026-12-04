@@ -4,5 +4,5 @@
 
 | 档案 | 内容 |
 | --- | --- |
-| [CASE-0009](CASE-0009/README.md) | 图例 0009 |
-| [CASE-0010](CASE-0010/README.md) | 图例 0010 |
+| [CASE-0009](CASE-0009/README.md) | 中国抗战历程 |
+| [CASE-0010](CASE-0010/README.md) | 七年战争 |

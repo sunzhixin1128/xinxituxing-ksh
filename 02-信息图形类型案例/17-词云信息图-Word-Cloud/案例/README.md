@@ -4,5 +4,5 @@
 
 | 档案 | 内容 |
 | --- | --- |
-| [CASE-0038](CASE-0038/README.md) | 图例 0038 |
-| [CASE-0039](CASE-0039/README.md) | 图例 0039 |
+| [CASE-0038](CASE-0038/README.md) | 领导力文字云 |
+| [CASE-0039](CASE-0039/README.md) | 创意设计文字云 |

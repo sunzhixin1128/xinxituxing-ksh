@@ -4,5 +4,5 @@
 
 | 档案 | 内容 |
 | --- | --- |
-| [CASE-0028](CASE-0028/README.md) | 图例 0028 |
-| [CASE-0029](CASE-0029/README.md) | 图例 0029 |
+| [CASE-0028](CASE-0028/README.md) | 人体结构图 |
+| [CASE-0029](CASE-0029/README.md) | 脑部解剖图 |

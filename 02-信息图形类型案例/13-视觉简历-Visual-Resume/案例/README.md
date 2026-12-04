@@ -4,5 +4,5 @@
 
 | 档案 | 内容 |
 | --- | --- |
-| [CASE-0030](CASE-0030/README.md) | 图例 0030 |
-| [CASE-0031](CASE-0031/README.md) | 图例 0031 |
+| [CASE-0030](CASE-0030/README.md) | 插画式视觉简历 |
+| [CASE-0031](CASE-0031/README.md) | 平面设计师简历 |

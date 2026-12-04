@@ -4,5 +4,5 @@
 
 | 档案 | 内容 |
 | --- | --- |
-| [CASE-0024](CASE-0024/README.md) | 图例 0024 |
-| [CASE-0025](CASE-0025/README.md) | 图例 0025 |
+| [CASE-0024](CASE-0024/README.md) | 披萨偏好调查 |
+| [CASE-0025](CASE-0025/README.md) | Z世代对经济前景的预期 |

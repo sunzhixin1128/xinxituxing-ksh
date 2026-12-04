@@ -4,5 +4,5 @@
 
 | 档案 | 内容 |
 | --- | --- |
-| [CASE-0036](CASE-0036/README.md) | 图例 0036 |
-| [CASE-0037](CASE-0037/README.md) | 图例 0037 |
+| [CASE-0036](CASE-0036/README.md) | 石油工业流程剖面 |
+| [CASE-0037](CASE-0037/README.md) | 食品供应链与智能工厂 |

@@ -4,5 +4,5 @@
 
 | 档案 | 内容 |
 | --- | --- |
-| [CASE-0020](CASE-0020/README.md) | 图例 0020 |
-| [CASE-0021](CASE-0021/README.md) | 图例 0021 |
+| [CASE-0020](CASE-0020/README.md) | 有轨电车专题 |
+| [CASE-0021](CASE-0021/README.md) | 曼德拉纪念专题 |
