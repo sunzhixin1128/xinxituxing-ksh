@@ -8,3 +8,7 @@
 | [CASE-0017](CASE-0017/README.md) | 多伦多城市概览 |
 | [CASE-0018](CASE-0018/README.md) | 上海城市地标 |
 | [CASE-0019](CASE-0019/README.md) | 伦敦城市地标 |
+
+## 参考图
+
+[自然与动物信息图 · 2 张](参考图/README.md)
