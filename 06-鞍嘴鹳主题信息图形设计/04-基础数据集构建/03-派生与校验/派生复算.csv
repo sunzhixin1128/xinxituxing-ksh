@@ -1,0 +1,4 @@
+check_id,metric,expression,value,unit,reference,expected,status
+C01,四组占比合计,A05+A06+A07+A08,100,%,100,100,一致
+C02,未成熟组占比,A05+A06+A07,73,%,A09,73,一致
+C03,跨年重见只数,A15+A16,6,只,A14,6,一致
