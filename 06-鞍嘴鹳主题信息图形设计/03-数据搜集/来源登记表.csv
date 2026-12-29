@@ -1,0 +1,9 @@
+source_id,资料类别,机构或作者,资料标题,原始链接,发布日期,采集日期,数据截止日,本地记录位置,定位,对应字段,用途,使用许可
+S1,调查论文,Gula J.、Mungole A.、Martin C.、Botha A.,Emerging insights into a Saddle-billed Stork population in Zambia: age structure and reproduction in two years of environmental extremes,https://storkibisspoonbill.org/wp-content/uploads/2022/08/2021Gula_Final.pdf,2022-03-09,,2021-08-04,01-公共数据集/README.md,SIS Conservation 2021年第3卷第27–32页,A01–A19、B03–B12、B14–B15,柳瓦平原2019和2021年调查，发布日期按网络发表日,仅引述汇总数据，未核实原图再发布许可
+S2,文本文献,BirdLife South Africa,Saddle-billed Stork,https://www.birdlife.org.za/red-data-book/red-list/saddle-billed-stork/,,,,02-文本文献/README.md,Identification、Ecology,B16–B18,形态限制与生态背景,再发布许可未核实，仅记录出处和摘录
+S3,文本文献,Safari West,"Stork, Saddle-billed",https://safariwest.org/wildlife/stork-saddle-billed/,,,,02-文本文献/README.md,Appearance 与体尺栏,B01、B02、B13、D01–D03,物种外观与体尺约数,再发布许可未核实，仅记录出处和摘录
+S6,文本文献,Krugerpark.co.za,克鲁格鞍嘴鹳调查（资料简称）,https://www.krugerpark.co.za/krugerpark-times-6-2-saddle-billed-stork-survey-25299.html,,,,00-来源登记.md,克鲁格南部2009–2010年调查,旧补充表 B06,仅留底，地区不同,再发布许可未核实，仅记录出处和摘录
+S7,文本文献,BirdLife South Africa,全球历史估计（资料简称）,https://www.birdlife.org.za/wp-content/uploads/2021/02/RDBB-Final-copy.pdf#page=160,,,,00-来源登记.md,PDF 第160页,旧补充表 B05,仅留底，2002年全球估计,再发布许可未核实，仅记录出处和摘录
+S9,文本文献,Oiseaux.net,Saddle-billed Stork,https://www.oiseaux.net/en/oiseaux/saddle-billed.stork.html,,,,02-文本文献/README.md,繁殖段,D09–D11,离巢日龄与巢址,再发布许可未核实，仅记录出处和摘录
+S10,文本文献,Maryland Zoo,Saddle-billed Stork,https://www.marylandzoo.org/animal/saddle-billed-stork/,,,,02-文本文献/README.md,繁殖段,D07–D08,窝卵数与孵卵期,再发布许可未核实，仅记录出处和摘录
+P1,自建记录,本项目,鞍嘴鹳——喙上的身份线索,,,,,03-自建数据集/README.md,站高、翼展、体重及调查栏,D04,人形参照与图例换算,项目自定参数
