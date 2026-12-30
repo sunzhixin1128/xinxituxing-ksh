@@ -1,0 +1,4 @@
+﻿check_id,metric,expression,value,unit,check_against,role
+C01,四组占比合计,A05+A06+A07+A08,100,%,100,检查百分比闭合
+C02,未成熟组占比复算,A05+A06+A07,73,%,A09,对照正文
+C03,跨年重见雌雄数复算,A15+A16,6,只,A14,对照正文
